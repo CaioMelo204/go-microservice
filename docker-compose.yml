@@ -1,0 +1,10 @@
+services:
+  go_db:
+    container_name: go_db
+    image: postgres:12-alpine
+    environment:
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_USER: goapp
+      POSTGRES_DB: goapp
+    ports:
+      - "5432:5432"
